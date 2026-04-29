@@ -1,0 +1,4 @@
+output/*
+*.o
+render
+.DS_Store
